@@ -66,3 +66,19 @@ Unlike traditional analytics dashboards, this system focuses on **optimization i
 ---
 
 ## 📂 Project Structure
+app.py → Streamlit dashboard
+optimization_engine.py → Optimization & decision logic
+hospital_data.csv → Sample hospital dataset
+requirements.txt → Dependencies
+
+
+---
+
+## 🚀 How to Run Locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+
+
+Upload hospital_data.csv to test the system.
