@@ -1,0 +1,6 @@
+Ward,Beds_Available,Current_Patients,Daily_Admissions,Staff_Available
+Emergency,20,18,10,12
+ICU,10,9,4,8
+General,50,35,12,20
+Pediatrics,30,20,6,10
+Maternity,25,22,5,12
